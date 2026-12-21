@@ -1,0 +1,46 @@
+# ---- Waveforms & simulation outputs (regeneratable, huge) ----
+*.vcd
+*.fsdb
+*.wlf
+*.wdb
+*.lxt
+*.vvp
+*.out
+transcript
+vsim.wlf
+work/
+obj_dir/
+
+# ---- Simulation run directories (if they only hold outputs) ----
+sim/
+sim_hw/
+
+# ---- Vivado generated folders ----
+.Xil/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+vivado*.jou
+vivado*.log
+*.backup.log
+
+# ---- Office temp/lock files (never commit these) ----
+~$*.docx
+~$*.doc
+~$*.pptx
+~$*.xlsx
+*.tmp
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Coursework & reports: keep local, never on GitHub ----
+*.docx
+~$*
+*Screenshot*.png
+Lab Assignment*
